@@ -1,0 +1,16 @@
+export const colors = {
+  coconut: '#FFF9EF',
+  ube: '#42216C',
+  paleUbe: '#F1E9F7',
+  coral: '#FF685A',
+  yellow: '#FFE15A',
+  teal: '#23C6A2',
+  ink: '#27133F',
+  muted: '#7E718C',
+  white: '#FFFFFF',
+  paper: '#FFFDF9',
+  journalLine: '#E9E0DA',
+  journalMuted: '#6E616E',
+  line: '#E8DFED',
+  danger: '#B83A34',
+};
